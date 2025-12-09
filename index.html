@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Word Playground</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --font-title: 'Fredoka', cursive;
+        --font-body: 'Nunito', sans-serif;
+      }
+
+      body {
+        font-family: var(--font-body);
+        background-color: #FFF9F0; /* Creamy warm background */
+        background-image: radial-gradient(#FFD6E0 2px, transparent 2px);
+        background-size: 40px 40px;
+        -webkit-font-smoothing: antialiased;
+        color: #4A4A4A;
+      }
+      
+      .font-title {
+        font-family: var(--font-title);
+      }
+      
+      .font-body {
+        font-family: var(--font-body);
+      }
+
+      /* Playful Scrollbar */
+      ::-webkit-scrollbar {
+        width: 12px;
+        height: 12px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #FFF0F5; 
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #FF9AA2; 
+        border-radius: 10px;
+        border: 3px solid #FFF0F5;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #FF6B6B; 
+      }
+
+      /* 3D Button Utility Class */
+      .btn-3d {
+        transition: all 0.1s;
+        transform: translateY(0);
+      }
+      .btn-3d:active {
+        transform: translateY(4px);
+        box-shadow: 0 0px 0 0 transparent !important;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.10.1",
+    "canvas-confetti": "https://aistudiocdn.com/canvas-confetti@^1.9.4",
+    "tone": "https://aistudiocdn.com/tone@^15.1.22"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
